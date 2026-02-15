@@ -1,4 +1,5 @@
 **EX-7 OVER PLOTTING REDUCTION TECHNIQUES**
+
 👩‍🎓 Student Details
 
 Name: Varsini K
